@@ -13,7 +13,7 @@ jobs:
     runs-on: ubuntu-latest
     defaults:
       run:
-        working-directory: TaskFlow/backend
+        working-directory: backend
 
     steps:
       - name: Checkout code
@@ -40,7 +40,7 @@ jobs:
     runs-on: ubuntu-latest
     defaults:
       run:
-        working-directory: TaskFlow/frontend
+        working-directory: frontend
 
     steps:
       - name: Checkout code
