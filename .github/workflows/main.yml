@@ -13,7 +13,7 @@ jobs:
     runs-on: ubuntu-latest
     defaults:
       run:
-        working-directory: backend
+        working-directory: TaskFlow/backend
 
     steps:
       - name: Checkout code
@@ -41,7 +41,7 @@ jobs:
     runs-on: ubuntu-latest
     defaults:
       run:
-        working-directory: frontend
+        working-directory: TaskFlow/frontend
 
     steps:
       - name: Checkout code
@@ -55,7 +55,7 @@ jobs:
       - name: Install dependencies
         run: npm ci
 
-      - name: Buildb 
+      - name: Build
         run: npm run build
-        env: 
+        env:
           VITE_API_URL: http://localhost:8000
